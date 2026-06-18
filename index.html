@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Tourism Hub</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container navbar">
+        <div class="logo">Aotearoa Toursim Hub</div>
+        <button class="menu-toggle" id="menuToggle">
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Discover</a></li>
+          <li><a href="">Insights</a></li>
+          <li><a href="">Events</a></li>
+          <li><a href="">Stories</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <!-- slide 1 -->
+      <div
+        class="slide active"
+        style="background-image: url(./images/slide1.jpeg)"
+      >
+        <div class="overlay"></div>
+      </div>
+
+      <!-- slide 2 -->
+      <div class="slide" style="background-image: url(./images/slide2.jpeg)">
+        <div class="overlay"></div>
+      </div>
+
+      <!-- slide 3 -->
+      <div class="slide" style="background-image: url(./images/slide3.jpeg)">
+        <div class="overlay"></div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="container hero-content">
+        <h1 id="heroTitle">Welcome to Aotearoa's Tourism Showcase</h1>
+
+        <p id="heroText">
+          Explore destinations, industry insights, campaign highlights, and
+          visitor experiences through a clean tourism-style homepage.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="" id="discover" class="btn btn-primary">Explore More</a>
+          <a href="" id="insights" class="btn btn-secondary">View Insights</a>
+        </div>
+      </div>
+
+      <!-- Arrows -->
+      <div class="slider-arrows">
+        <button class="arrow prev" id="prevSlide">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <button class="arrow next" id="nextSlide">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- Dots -->
+      <div class="slider-controls">
+        <span class="dot active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+        <span class="dot" data-slide="2"></span>
+      </div>
+    </section>
+
+    <!-- DISCOVER -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">Discover New Zealand Experiences</h2>
+        <p class="section-text">
+          This section is inspired by a destination marketing homepage.
+        </p>
+        <div class="grid-3">
+          <div class="card">
+            <img src="./images/mountains.jpeg" alt="Mountains" />
+            <div class="card-content">
+              <h3>Nature and Landscapes</h3>
+              <p>
+                Highlight scenic destinations, national parks, lakes, mountains,
+                and outdoor travel experiences.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./images/adventure.jpeg" alt="Adventure" />
+            <div class="card-content">
+              <h3>Adventure</h3>
+              <p>
+                Promote hiking, water activities, road trips, and seasonal
+                adventure packages.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/culture.jpeg" alt="Culture" />
+            <div class="card-content">
+              <h3>Culture and Heritage</h3>
+              <p>
+                Showcase local culture, food, events, heritage sites, and
+                regional stories.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSIGHTS -->
+    <section class="stats">
+      <div class="container">
+        <h2 class="section-title">Tourism Insights</h2>
+        <p class="section-text">
+          This area can be used for visitor numbers, campaign performance,
+          market research, or tourism trend summaries
+        </p>
+        <div class="stats-grid">
+          <div class="stat-box">
+            <h3>1.8M</h3>
+            <p>Annual Visitors</p>
+          </div>
+
+          <div class="stat-box">
+            <h3>120+</h3>
+            <p>Regional Partners</p>
+          </div>
+
+          <div class="stat-box">
+            <h3>45</h3>
+            <p>Campaign Projects</p>
+          </div>
+
+          <div class="stat-box">
+            <h3>92%</h3>
+            <p>Visitors Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">Upcoming Events</h2>
+        <p class="section-text">
+          Use this section to display tourism expos, regional events, webinars,
+          workshops, or campaign launches.
+        </p>
+
+        <!-- events list -->
+        <div class="events-list">
+          <div class="event-item">
+            <div class="event-date">24 July 2026</div>
+            <div>
+              <h3>Tourism Growth Forum</h3>
+              <p>Auckland, New Zealand</p>
+            </div>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+          <!-- event item -->
+          <div class="event-item">
+            <div class="event-date">24 July 2026</div>
+            <div>
+              <h3>Tourism Growth Forum</h3>
+              <p>Auckland, New Zealand</p>
+            </div>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+
+          <!-- event item -->
+          <div class="event-item">
+            <div class="event-date">24 July 2026</div>
+            <div>
+              <h3>Tourism Growth Forum</h3>
+              <p>Auckland, New Zealand</p>
+            </div>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORIES -->
+    <section id="stories">
+      <div class="container">
+        <h2 class="section-title">Latest Stories</h2>
+
+        <p class="section-text">
+          Add recent updates, case studies, campaign stories, destination
+          highlights, or tourism development news here.
+        </p>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-content">
+              <h3>Building stronger destination storytelling</h3>
+
+              <p>
+                Share how your website promotes travel experiences and
+                encourages visitors to explore different regions.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-content">
+              <h3>Using tourism data to support strategy</h3>
+
+              <p>
+                Explain market trends, audience insights, and visitor
+                preferences to inform tourism planning.
+              </p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-content">
+              <h3>Connecting travellers with regional experiences</h3>
+
+              <p>
+                Highlight local operators, activity providers, and regional
+                attractions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <!-- col1 -->
+          <div>
+            <h4>About</h4>
+            <ul>
+              <li><a href="">Link1</a></li>
+              <li><a href="">Link2</a></li>
+              <li><a href="">Link3</a></li>
+              <li><a href="">Link4</a></li>
+            </ul>
+          </div>
+
+          <!--  col 2-->
+          <div>
+            <h4>Resource</h4>
+            <ul>
+              <li><a href="">Link4</a></li>
+              <li><a href="">Link4</a></li>
+              <li><a href="">Link4</a></li>
+              <li><a href="">Link4</a></li>
+            </ul>
+          </div>
+
+          <!-- col 3  -->
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="">Link4</a></li>
+              <li><a href="">Link4</a></li>
+              <li><a href="">Link4</a></li>
+              <li><a href="">Link4</a></li>
+            </ul>
+          </div>
+
+          <!--  col 2-->
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="">Link4</a></li>
+              <li><a href="">Link4</a></li>
+              <li><a href="">Link4</a></li>
+              <li><a href="">Link4</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- copy right -->
+        <div class="footer-bottom">
+          <p>&copy; 2026 Aotearoa Tourism Hub.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to top button -->
+
+    <button id="scrollTopBtn" class="scroll-top-btn">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
